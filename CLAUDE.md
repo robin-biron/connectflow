@@ -36,7 +36,7 @@ Networking assistant for Robin Biron (Data & AI Solution Engineer, Geneva). Goal
 
 ## Work items (GitHub Project "Robin – Delivery")
 
-- Every task starts from an issue. If none exists, create it with `gh issue create` using the templates, a type label (`feature`, `bug`, `chore`, `docs`, `ops`) and a priority (`P1`–`P3`), and add it to the project.
+- Every task starts from an issue. If none exists, create it with `gh issue create` using the templates, a type label (`feature`, `bug`, `chore`, `docs`, `ops`) and a priority (`P1`–`P3`), and add it to the project: `gh project item-add 3 --owner robin-biron --url <issue-url>` (board: https://github.com/users/robin-biron/projects/3).
 - Lifecycle: issue → branch `feat/<number>-<slug>` → checks → PR with `Closes #<number>` → merge. Move the item through Backlog, Ready, In progress, In review, Done.
 - A bug found along the way becomes its own issue; do not fix it silently.
 - Blocked for more than one session: add `blocked` and state the open question in the issue.
