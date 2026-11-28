@@ -9,6 +9,10 @@ private/
 *.xls
 *.csv
 
+# Personal Claude Code overrides
+.claude/settings.local.json
+CLAUDE.local.md
+
 # OS / editor
 .DS_Store
 .vscode/
