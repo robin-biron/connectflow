@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+
+# Private data: attendee lists, contacts, exports
+data/
+private/
+*.xlsx
+*.xls
+*.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+.venv/
+__pycache__/
