@@ -38,6 +38,7 @@ Networking assistant for Robin Biron (Data & AI Solution Engineer, Geneva). Goal
 
 - Every task starts from an issue. If none exists, create it with `gh issue create` using the templates, a type label (`feature`, `bug`, `chore`, `docs`, `ops`) and a priority (`P1`–`P3`), and add it to the project: `gh project item-add 3 --owner robin-biron --url <issue-url>` (board: https://github.com/users/robin-biron/projects/3).
 - Lifecycle: issue → branch `feat/<number>-<slug>` → checks → PR with `Closes #<number>` → merge. Move the item through Backlog, Ready, In progress, In review, Done.
+- Requests given on the fly in chat: before acting, check `gh issue list` and reuse an open issue when the request fits it (comment the progress). Otherwise create one: `ops` for outreach, meetings and follow-ups; `feature`/`chore`/`docs` for repo changes; P1 when tied to a date in the next 7 days. Group small related asks in one issue instead of creating one per message.
 - A bug found along the way becomes its own issue; do not fix it silently.
 - Blocked for more than one session: add `blocked` and state the open question in the issue.
 - End of session: comment on the issue (done, left, next step) and propose the next item from Ready.
